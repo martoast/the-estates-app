@@ -1,28 +1,31 @@
 {{-- ============================== GALERÍA (dual-row marquee + slideshow lightbox) ============================== --}}
 @php
-    // Row 1 — interiores (casas + departamentos). Row 2 — exteriores & comunidad.
-    $rowCasas = [
-        ['img' => 'estates-sala-cocina.jpg', 'alt' => 'Sala y comedor hacia la cocina'],
-        ['img' => 'estates-sala-exterior.jpg', 'alt' => 'Sala abierta a la terraza'],
-        ['img' => 'estates-recamara-principal.jpg', 'alt' => 'Recámara principal'],
-        ['img' => 'estates-vista-mar.jpg', 'alt' => 'Jardín y alberca con vista al mar'],
-        ['img' => 'estates-casa-vista-mar.jpg', 'alt' => 'Villa tipo con vista al Pacífico'],
-        ['img' => 'estates-fachada.jpg', 'alt' => 'Fachada de villa al atardecer'],
+    // Row 1 — interiores. Row 2 — exteriores.
+    $rowInteriores = [
+        ['img' => 'villa-sala-comedor-vista-mar.webp', 'alt' => 'Sala y comedor con vista al mar'],
+        ['img' => 'villa-cocina.webp', 'alt' => 'Cocina con isla y gabinetes de madera'],
+        ['img' => 'villa-recamara-principal.webp', 'alt' => 'Recámara principal con salida al jardín'],
+        ['img' => 'villa-comedor.webp', 'alt' => 'Comedor y sala con chimenea'],
+        ['img' => 'villa-sala-tv.webp', 'alt' => 'Sala de TV con comedor y barra'],
+        ['img' => 'villa-recamara-terraza.webp', 'alt' => 'Recámara con salida a la terraza'],
+        ['img' => 'villa-sala-cocina.webp', 'alt' => 'Sala de doble altura hacia la cocina'],
     ];
-    $rowComunidad = [
-        ['img' => 'estates-aerea.jpg', 'alt' => 'Vista aérea de The Estates'],
-        ['img' => 'estates-aerea-conjunto.jpg', 'alt' => 'Vista aérea del conjunto'],
-        ['img' => 'estates-calle.jpg', 'alt' => 'Calle interior de la comunidad'],
-        ['img' => 'estates-caseta-acceso.jpg', 'alt' => 'Acceso y caseta de seguridad'],
-        ['img' => 'estates-fachada-alt.jpg', 'alt' => 'Villa tipo de The Estates'],
+    $rowExteriores = [
+        ['img' => 'villa-aerea-pacifico.webp', 'alt' => 'Vista aérea de la villa con el Pacífico al fondo'],
+        ['img' => 'villa-terraza-atardecer.webp', 'alt' => 'Terraza de la villa al atardecer'],
+        ['img' => 'villa-alberca-jardin.webp', 'alt' => 'Jardín, terraza y alberca'],
+        ['img' => 'villa-aerea-jardin.webp', 'alt' => 'Villa con alberca, jardín y fogatero'],
+        ['img' => 'villa-terraza-dia.webp', 'alt' => 'Terraza exterior con sala de estar'],
+        ['img' => 'villa-aerea-alberca.webp', 'alt' => 'Vista aérea de la villa y su alberca'],
+        ['img' => 'villa-portada.webp', 'alt' => 'Villa con pérgola y alberca al atardecer'],
     ];
 
     // Flat, ordered list shared by the lightbox slideshow. Each gallery
     // button opens at its index in this list (both marquee copies map to it).
-    $casasCount = count($rowCasas);
+    $interioresCount = count($rowInteriores);
     $lightbox = array_map(
         fn ($i) => ['src' => asset('images/' . $i['img']), 'alt' => $i['alt']],
-        array_merge($rowCasas, $rowComunidad),
+        array_merge($rowInteriores, $rowExteriores),
     );
 @endphp
 
@@ -64,7 +67,7 @@
             <div class="marquee-track marquee-track--rtl">
                 @foreach (range(1, 2) as $copy)
                     <div class="flex" @if ($copy === 2) aria-hidden="true" @endif>
-                        @foreach ($rowCasas as $idx => $item)
+                        @foreach ($rowInteriores as $idx => $item)
                             <button
                                 type="button"
                                 @click="openAt({{ $idx }})"
@@ -89,10 +92,10 @@
             <div class="marquee-track marquee-track--ltr">
                 @foreach (range(1, 2) as $copy)
                     <div class="flex" @if ($copy === 2) aria-hidden="true" @endif>
-                        @foreach ($rowComunidad as $idx => $item)
+                        @foreach ($rowExteriores as $idx => $item)
                             <button
                                 type="button"
-                                @click="openAt({{ $casasCount + $idx }})"
+                                @click="openAt({{ $interioresCount + $idx }})"
                                 class="group mr-5 block shrink-0 overflow-hidden rounded-2xl"
                                 tabindex="{{ $copy === 2 ? '-1' : '0' }}"
                             >

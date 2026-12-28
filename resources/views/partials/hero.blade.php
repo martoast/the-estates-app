@@ -3,8 +3,8 @@
     {{-- Backdrop --}}
     <div class="absolute inset-0">
         <img
-            src="{{ asset('images/the-estates-hero.jpg') }}"
-            alt="Villa de The Estates con alberca y jardines al atardecer"
+            src="{{ asset('images/villa-portada.webp') }}"
+            alt="Villa de The Estates con pérgola, alberca y jardines al atardecer"
             class="kenburns h-full w-full object-cover object-center"
             fetchpriority="high"
         >

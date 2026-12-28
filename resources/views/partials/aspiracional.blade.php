@@ -1,7 +1,7 @@
 {{-- ============================== ASPIRACIONAL (blueprint: emotional band before availability) ============================== --}}
 <section class="grain relative flex min-h-[80svh] items-center overflow-hidden bg-ocean-950">
     <div class="absolute inset-0">
-        <img src="{{ asset('images/estates-vista-mar.jpg') }}" alt="Jardín y alberca con vista al mar en The Estates" loading="lazy"
+        <img src="{{ asset('images/villa-alberca-jardin.webp') }}" alt="Jardín, terraza y alberca de una villa en The Estates" loading="lazy"
             class="h-full w-full object-cover">
         <div class="absolute inset-0 bg-gradient-to-t from-ocean-950/85 via-ocean-950/40 to-ocean-950/55"></div>
     </div>

@@ -1,15 +1,18 @@
 {{-- ============================== RESIDENCIAS ============================== --}}
 @php
-    // Shared cinematic showcase — the delivered renders (not prototype-specific).
+    // Shared cinematic showcase — photos of the finished villa (not prototype-specific).
     $showcase = [
-        ['img' => 'estates-vista-aerea-v4.jpg',     'alt' => 'Vista aérea de las villas de The Estates con el Pacífico al fondo'],
-        ['img' => 'estates-fachada.jpg',           'alt' => 'Fachada de villa tipo al atardecer'],
-        ['img' => 'estates-vista-mar.jpg',          'alt' => 'Jardín y alberca con vista al mar'],
-        ['img' => 'estates-sala-cocina.jpg',        'alt' => 'Sala y comedor hacia la cocina'],
-        ['img' => 'estates-sala-exterior.jpg',      'alt' => 'Sala abierta a la terraza exterior'],
-        ['img' => 'estates-recamara-principal.jpg', 'alt' => 'Recámara principal'],
-        ['img' => 'estates-casa-vista-mar.jpg',     'alt' => 'Villa tipo con vista al Pacífico'],
-        ['img' => 'estates-calle.jpg',              'alt' => 'Calle interior de la comunidad'],
+        ['img' => 'villa-aerea-jardin.webp', 'alt' => 'Villa con alberca, jardín y fogatero'],
+        ['img' => 'villa-terraza-atardecer.webp', 'alt' => 'Terraza de la villa al atardecer'],
+        ['img' => 'villa-alberca-jardin.webp', 'alt' => 'Jardín, terraza y alberca'],
+        ['img' => 'villa-sala-comedor-vista-mar.webp', 'alt' => 'Sala y comedor con vista al mar'],
+        ['img' => 'villa-sala-cocina.webp', 'alt' => 'Sala de doble altura hacia la cocina'],
+        ['img' => 'villa-comedor.webp', 'alt' => 'Comedor y sala con chimenea'],
+        ['img' => 'villa-cocina.webp', 'alt' => 'Cocina con isla y gabinetes de madera'],
+        ['img' => 'villa-recamara-principal.webp', 'alt' => 'Recámara principal con salida al jardín'],
+        ['img' => 'villa-recamara-terraza.webp', 'alt' => 'Recámara con salida a la terraza'],
+        ['img' => 'villa-sala-tv.webp', 'alt' => 'Sala de TV con comedor y barra'],
+        ['img' => 'villa-terraza-dia.webp', 'alt' => 'Terraza exterior con sala de estar'],
     ];
 
     // Three prototypes — all share Nivel 1 (206.17 m²); they differ in the basement program.
