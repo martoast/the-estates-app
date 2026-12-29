@@ -27,7 +27,7 @@
                 {{-- Key numbers (blueprint: proyecto stat row) --}}
                 <dl class="mt-10 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-4">
                     @foreach ([
-                        ['n' => '20', 'es' => 'Villas · Etapa 1', 'en' => 'Villas · Stage 1'],
+                        ['n' => '20', 'es' => 'Villas · Etapa 1', 'en' => 'Villas · Phase 1'],
                         ['n' => '3', 'es' => 'Prototipos', 'en' => 'Prototypes'],
                         ['n' => '2–4', 'es' => 'Recámaras', 'en' => 'Bedrooms'],
                         ['n' => '250+', 'es' => 'm² totales', 'en' => 'Total m²'],

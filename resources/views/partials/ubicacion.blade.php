@@ -28,7 +28,7 @@
                 <div class="reveal-group mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-sand-50/15 bg-sand-50/10 backdrop-blur-sm sm:grid-cols-3">
                     @foreach ([
                         ['t' => '8 min', 'es' => 'Frontera', 'en' => 'Border'],
-                        ['t' => '10 min', 'es' => 'Zona Río Tijuana', 'en' => 'Tijuana River Zone'],
+                        ['t' => '10 min', 'es' => 'Zona Río Tijuana', 'en' => 'Zona Río'],
                         ['t' => '13 min', 'es' => 'Aeropuerto', 'en' => 'Airport'],
                     ] as $destino)
                         <div class="flex items-center justify-center gap-3 bg-ocean-950/40 px-5 py-5 text-center sm:flex-col sm:gap-0 sm:px-6 sm:py-7">

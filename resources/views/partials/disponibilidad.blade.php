@@ -29,7 +29,7 @@
             <p class="mt-6 text-lg leading-relaxed text-sand-100/70">
                 <x-t>
                     <x-slot:es>Etapa 1 · 20 villas. Pasa el cursor o toca cada lote para ver su estado.</x-slot:es>
-                    <x-slot:en>Stage 1 · 20 villas. Hover or tap any lot to see its status.</x-slot:en>
+                    <x-slot:en>Phase 1 · 20 villas. Hover or tap any lot to see its status.</x-slot:en>
                 </x-t>
             </p>
         </div>
@@ -81,7 +81,7 @@
                 <div class="flex min-h-[20rem] flex-col justify-center rounded-2xl border border-sand-50/15 bg-ocean-900/60 p-8 backdrop-blur-sm lg:min-h-[24rem] lg:p-10">
                     <template x-if="!active">
                         <div class="py-2">
-                            <p class="eyebrow text-[0.6rem] text-ocean-300"><x-t><x-slot:es>Etapa 1 · Villas</x-slot:es><x-slot:en>Stage 1 · Villas</x-slot:en></x-t></p>
+                            <p class="eyebrow text-[0.6rem] text-ocean-300"><x-t><x-slot:es>Etapa 1 · Villas</x-slot:es><x-slot:en>Phase 1 · Villas</x-slot:en></x-t></p>
                             <p class="display mt-3 text-3xl font-light text-sand-50">
                                 <x-t><x-slot:es>Selecciona un lote para ver los detalles</x-slot:es><x-slot:en>Select a lot to see the details</x-slot:en></x-t>
                             </p>
@@ -101,7 +101,7 @@
                     <template x-if="active">
                         <div class="py-2">
                             <div class="flex items-center justify-between">
-                                <p class="eyebrow text-[0.6rem] text-ocean-300"><x-t><x-slot:es>Etapa 1 · Villas</x-slot:es><x-slot:en>Stage 1 · Villas</x-slot:en></x-t></p>
+                                <p class="eyebrow text-[0.6rem] text-ocean-300"><x-t><x-slot:es>Etapa 1 · Villas</x-slot:es><x-slot:en>Phase 1 · Villas</x-slot:en></x-t></p>
                                 <span class="eyebrow rounded-full px-3 py-1 text-[0.5rem]"
                                     :class="active && active.status === 'available' ? 'bg-terra-400/20 text-terra-300' : 'bg-olive-400/20 text-olive-300'">
                                     <span x-show="active && active.status === 'available'"><span class="lang-es">Disponible</span><span class="lang-en">Available</span></span>
