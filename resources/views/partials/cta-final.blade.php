@@ -1,7 +1,7 @@
 {{-- ============================== CTA FINAL (blueprint: last emotional push back to the form) ============================== --}}
 <section class="grain relative flex min-h-[80svh] items-center overflow-hidden bg-ocean-950">
     <div class="absolute inset-0">
-        <img src="{{ asset('images/villa-aerea-alberca.webp') }}" alt="Vista aérea de una villa de The Estates con jardín y alberca" loading="lazy"
+        <img src="{{ asset('images/villa-pergola-aerea-alberca.webp') }}" alt="Vista aérea de una villa de The Estates con pérgola, jardín y alberca" loading="lazy"
             class="h-full w-full object-cover">
         <div class="absolute inset-0 bg-gradient-to-t from-ocean-950/90 via-ocean-950/45 to-ocean-950/55"></div>
     </div>

@@ -2,9 +2,9 @@
 @php
     // Shared cinematic showcase — photos of the finished villa (not prototype-specific).
     $showcase = [
-        ['img' => 'villa-aerea-jardin.webp', 'alt' => 'Villa con alberca, jardín y fogatero'],
-        ['img' => 'villa-terraza-atardecer.webp', 'alt' => 'Terraza de la villa al atardecer'],
-        ['img' => 'villa-alberca-jardin.webp', 'alt' => 'Jardín, terraza y alberca'],
+        ['img' => 'villa-pergola-aerea-jardin.webp', 'alt' => 'Villa con pérgola, alberca, jardín y fogatero'],
+        ['img' => 'villa-pergola-terraza-atardecer.webp', 'alt' => 'Terraza con pérgola al atardecer'],
+        ['img' => 'villa-pergola-alberca-h.webp', 'alt' => 'Terraza con pérgola, jardín y alberca'],
         ['img' => 'villa-sala-comedor-vista-mar.webp', 'alt' => 'Sala y comedor con vista al mar'],
         ['img' => 'villa-sala-cocina.webp', 'alt' => 'Sala de doble altura hacia la cocina'],
         ['img' => 'villa-comedor.webp', 'alt' => 'Comedor y sala con chimenea'],
@@ -12,7 +12,6 @@
         ['img' => 'villa-recamara-principal.webp', 'alt' => 'Recámara principal con salida al jardín'],
         ['img' => 'villa-recamara-terraza.webp', 'alt' => 'Recámara con salida a la terraza'],
         ['img' => 'villa-sala-tv.webp', 'alt' => 'Sala de TV con comedor y barra'],
-        ['img' => 'villa-terraza-dia.webp', 'alt' => 'Terraza exterior con sala de estar'],
     ];
 
     // Three prototypes — all share Nivel 1 (206.17 m²); they differ in the basement program.

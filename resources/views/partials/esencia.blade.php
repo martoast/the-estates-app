@@ -44,7 +44,7 @@
             <div class="reveal relative lg:col-span-5">
                 <div class="overflow-hidden rounded-2xl bg-ocean-950 shadow-xl shadow-ink/10">
                     <img
-                        src="{{ asset('images/villa-aerea-pacifico.webp') }}"
+                        src="{{ asset('images/villa-pergola-aerea-pacifico.webp') }}"
                         alt="Vista aérea de una villa de The Estates con el Pacífico al fondo"
                         loading="lazy"
                         class="aspect-[4/5] w-full object-cover"

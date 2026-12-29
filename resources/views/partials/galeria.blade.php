@@ -11,12 +11,11 @@
         ['img' => 'villa-sala-cocina.webp', 'alt' => 'Sala de doble altura hacia la cocina'],
     ];
     $rowExteriores = [
-        ['img' => 'villa-aerea-pacifico.webp', 'alt' => 'Vista aérea de la villa con el Pacífico al fondo'],
-        ['img' => 'villa-terraza-atardecer.webp', 'alt' => 'Terraza de la villa al atardecer'],
-        ['img' => 'villa-alberca-jardin.webp', 'alt' => 'Jardín, terraza y alberca'],
-        ['img' => 'villa-aerea-jardin.webp', 'alt' => 'Villa con alberca, jardín y fogatero'],
-        ['img' => 'villa-terraza-dia.webp', 'alt' => 'Terraza exterior con sala de estar'],
-        ['img' => 'villa-aerea-alberca.webp', 'alt' => 'Vista aérea de la villa y su alberca'],
+        ['img' => 'villa-pergola-aerea-pacifico.webp', 'alt' => 'Vista aérea de la villa con pérgola y el Pacífico al fondo'],
+        ['img' => 'villa-pergola-terraza-atardecer.webp', 'alt' => 'Terraza con pérgola al atardecer'],
+        ['img' => 'villa-pergola-alberca.webp', 'alt' => 'Terraza con pérgola, jardín y alberca'],
+        ['img' => 'villa-pergola-aerea-jardin.webp', 'alt' => 'Villa con pérgola, alberca, jardín y fogatero'],
+        ['img' => 'villa-pergola-aerea-alberca.webp', 'alt' => 'Vista aérea de la villa, su pérgola y su alberca'],
         ['img' => 'villa-portada.webp', 'alt' => 'Villa con pérgola y alberca al atardecer'],
     ];
 
