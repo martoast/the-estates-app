@@ -28,8 +28,8 @@
             </h2>
             <p class="mt-6 text-lg leading-relaxed text-sand-100/70">
                 <x-t>
-                    <x-slot:es>Etapa 1 · {{ count($lots) }} villas. Pasa el cursor o toca cada lote para ver su estado.</x-slot:es>
-                    <x-slot:en>Stage 1 · {{ count($lots) }} villas. Hover or tap any lot to see its status.</x-slot:en>
+                    <x-slot:es>Etapa 1 · 20 villas. Pasa el cursor o toca cada lote para ver su estado.</x-slot:es>
+                    <x-slot:en>Stage 1 · 20 villas. Hover or tap any lot to see its status.</x-slot:en>
                 </x-t>
             </p>
         </div>
@@ -37,7 +37,7 @@
         {{-- Filter chips + live counts --}}
         <div class="reveal mt-10 flex flex-wrap items-center justify-center gap-3">
             @php
-                $chips = [['k'=>'all','es'=>'Todos','en'=>'All','n'=>count($lots)],
+                $chips = [['k'=>'all','es'=>'Todos','en'=>'All','n'=>null],
                           ['k'=>'available','es'=>'Disponibles','en'=>'Available','n'=>$avail]];
                 if ($reserved) $chips[] = ['k'=>'reserved','es'=>'Apartados','en'=>'Reserved','n'=>$reserved];
                 if ($sold) $chips[] = ['k'=>'sold','es'=>'Vendidos','en'=>'Sold','n'=>$sold];
@@ -47,7 +47,7 @@
                     class="eyebrow flex items-center gap-2 rounded-full border px-5 py-2.5 text-[0.6rem] transition-colors duration-300"
                     :class="filter === '{{ $chip['k'] }}' ? 'border-sand-50 bg-sand-50/15 text-sand-50' : 'border-sand-50/15 text-sand-200/70 hover:border-sand-50/40'">
                     <span class="lang-es">{{ $chip['es'] }}</span><span class="lang-en">{{ $chip['en'] }}</span>
-                    <span class="text-sand-200/50">{{ $chip['n'] }}</span>
+                    @if ($chip['n'] !== null)<span class="text-sand-200/50">{{ $chip['n'] }}</span>@endif
                 </button>
             @endforeach
         </div>

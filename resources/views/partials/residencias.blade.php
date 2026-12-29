@@ -65,30 +65,10 @@
         {{-- Cinematic showcase + thumbnails (single Alpine scope) --}}
         <div class="mt-16"
              x-data="{ active: '{{ asset('images/' . $showcase[0]['img']) }}', loading: false, show(i){ if(i===this.active) return; this.loading=true; setTimeout(()=>this.active=i, 180); } }">
-            <div class="group relative overflow-hidden rounded-3xl bg-ocean-950 shadow-2xl shadow-ink/10">
+            <div class="relative overflow-hidden rounded-3xl bg-ocean-950 shadow-2xl shadow-ink/10">
                 <img :src="active" @load="loading=false" alt="The Estates"
                     class="aspect-[4/3] w-full object-cover transition-opacity duration-300 sm:aspect-video"
                     :class="loading ? 'opacity-0' : 'opacity-100'">
-                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ocean-950/80 via-ocean-950/10 to-transparent"></div>
-
-                {{-- Glass info panel --}}
-                <div class="relative z-10 -mt-16 p-4 sm:absolute sm:inset-x-0 sm:bottom-0 sm:z-auto sm:mt-0 sm:max-w-lg sm:p-6 lg:p-10">
-                    <div class="rounded-2xl border border-sand-50/15 bg-ocean-950/40 p-5 backdrop-blur-md sm:p-6 lg:p-8">
-                        <p class="eyebrow text-[0.6rem] text-terra-300"><x-t><x-slot:es>22 villas · Etapa 1</x-slot:es><x-slot:en>22 villas · Phase 1</x-slot:en></x-t></p>
-                        <p class="eyebrow mt-1 text-[0.55rem] text-sand-100/60"><x-t><x-slot:es>123 villas en total</x-slot:es><x-slot:en>123 villas in total</x-slot:en></x-t></p>
-                        <h3 class="display mt-3 text-4xl font-light text-sand-50 sm:text-5xl">Villas <em>The Estates</em></h3>
-                        <p class="mt-4 text-sm leading-relaxed text-sand-100/85">
-                            <x-t>
-                                <x-slot:es>Villas mediterráneas de piedra y teja sobre amplios lotes, con jardines privados, alberca y vistas abiertas al mar.</x-slot:es>
-                                <x-slot:en>Mediterranean stone-and-tile villas on generous lots, with private gardens, a pool, and open ocean views.</x-slot:en>
-                            </x-t>
-                        </p>
-                        <a href="#contacto" class="eyebrow mt-6 inline-flex items-center gap-3 text-[0.6rem] text-sand-50">
-                            <x-t><x-slot:es>Agendar visita</x-slot:es><x-slot:en>Schedule a visit</x-slot:en></x-t>
-                            <span class="block h-px w-8 bg-terra-300 transition-all duration-300 group-hover:w-12"></span>
-                        </a>
-                    </div>
-                </div>
             </div>
 
             {{-- Thumbnail strip --}}
@@ -100,6 +80,27 @@
                         <img src="{{ asset('images/' . $item['img']) }}" alt="{{ $item['alt'] }}" loading="lazy" class="h-full w-full object-cover">
                     </button>
                 @endforeach
+            </div>
+
+            {{-- Info block (below the photo, never on top of it) --}}
+            <div class="group mt-10 grid gap-6 lg:grid-cols-2 lg:items-end lg:gap-16">
+                <div>
+                    <p class="eyebrow text-[0.6rem] text-terra-500"><x-t><x-slot:es>20 villas · Etapa 1</x-slot:es><x-slot:en>20 villas · Phase 1</x-slot:en></x-t></p>
+                    <p class="eyebrow mt-1 text-[0.55rem] text-ink-soft"><x-t><x-slot:es>123 villas en total</x-slot:es><x-slot:en>123 villas in total</x-slot:en></x-t></p>
+                    <h3 class="display mt-3 text-4xl font-light text-ink sm:text-5xl">Villas <em>The Estates</em></h3>
+                </div>
+                <div>
+                    <p class="leading-relaxed text-ink-soft">
+                        <x-t>
+                            <x-slot:es>Villas mediterráneas de piedra y teja sobre amplios lotes, con jardines privados, alberca y vistas abiertas al mar.</x-slot:es>
+                            <x-slot:en>Mediterranean stone-and-tile villas on generous lots, with private gardens, a pool, and open ocean views.</x-slot:en>
+                        </x-t>
+                    </p>
+                    <a href="#contacto" class="eyebrow mt-6 inline-flex items-center gap-3 text-[0.6rem] text-ink">
+                        <x-t><x-slot:es>Agendar visita</x-slot:es><x-slot:en>Schedule a visit</x-slot:en></x-t>
+                        <span class="block h-px w-8 bg-terra-500 transition-all duration-300 group-hover:w-12"></span>
+                    </a>
+                </div>
             </div>
         </div>
 
